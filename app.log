@@ -1,0 +1,5 @@
+﻿[2026-11-29 18:48:12] ПОМИЛКА: Файл '/Users/katerynanykytyuk/Desktop/CSharp_Labs/FlightsProject/FlightsApp/bin/Debug/net10.0/flights.txt' не знайдено.
+[2026-11-29 18:50:10] Результати 'Відбір (3, до 3 грн)' записано у файл 'report.txt'.
+[2026-11-29 18:53:56] ПОМИЛКА: Файл '/Users/katerynanykytyuk/Desktop/CSharp_Labs/FlightsProject/FlightsApp/bin/Debug/net10.0/flights.txt' не знайдено.
+[2026-11-29 18:55:08] Успішно зчитано 12 рейсів із файлу '/Users/katerynanykytyuk/Desktop/CSharp_Labs/FlightsProject/FlightsApp/bin/Debug/net10.0/flights.txt'.
+[2026-11-29 18:55:14] Результати 'Підрахунок місць' записано у файл 'report.txt'.

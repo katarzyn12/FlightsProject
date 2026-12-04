@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FlightsApp.Tests/FlightsApp.Tests.csproj" />
+  <Project Path="FlightsApp/FlightsApp.csproj" />
+</Solution>
